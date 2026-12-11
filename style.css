@@ -1,0 +1,22 @@
+table{
+    border-collapse: collapse;
+    margin-left: 20px;
+}
+table td:nth-child(2),
+table td:nth-child(3){
+    text-align: center;
+}
+.goida th,
+.goida td{
+    border: 1px solid goldenrod;
+    padding: 8px;
+}
+.xz {
+    background: rgb(255, 0, 255);
+}
+.xzxz {
+    background: rgb(127, 0, 255);
+}
+.xzxzxz {
+    background: rgb(0, 0, 255);
+}
